@@ -1,6 +1,6 @@
 # ChatAppPro
 
-ChatApp Pro is a full-stack web application built with React and Vite for the frontend and Node.js for the backend, designed to provide a seamless, real-time chat experience. This project demonstrates a modern web application architecture using the latest technologies.
+The ChatApp Pro is a full-stack web application built with React and Vite for the frontend and Node.js for the backend, designed to provide a seamless, real-time chat experience. This project demonstrates a modern web application architecture using the latest technologies.
 
 ## Live Demo
 
